@@ -1,5 +1,8 @@
 Welcome to the Stock-Analysis wiki!
 
+![](2017 Non Refactored.png)
+![](2018 Non Refactored.png)
+
 ![](2018 Refactored Macro.png)
 ![](2017 Refactored Macro.png)
 
